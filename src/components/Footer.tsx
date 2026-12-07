@@ -5,9 +5,11 @@ export function Footer() {
         <p className="text-gray-500 text-sm">
           &copy; {new Date().getFullYear()} DreamRealized Tech LLC. All rights reserved.
         </p>
-        <p className="text-gray-600 text-sm">
-          Empowering businesses with intelligent solutions.
-        </p>
+        <nav className="flex items-center gap-6 text-sm">
+          <a href="/privacy" className="text-gray-500 hover:text-white transition-colors">Privacy</a>
+          <a href="/terms" className="text-gray-500 hover:text-white transition-colors">Terms</a>
+          <a href="/data-deletion" className="text-gray-500 hover:text-white transition-colors">Data Deletion</a>
+        </nav>
       </div>
     </footer>
   )
